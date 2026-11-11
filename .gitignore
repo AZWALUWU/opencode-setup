@@ -1,0 +1,10 @@
+# Secrets and local state — never commit
+service.json
+auth.json
+.env
+.env.*
+*.db
+*.db-shm
+*.db-wal
+*.log
+node_modules/
