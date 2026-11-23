@@ -1,5 +1,7 @@
 # Secrets and local state — never commit
 service.json
+github-mcp-token
+.ponytail-active
 auth.json
 .env
 .env.*

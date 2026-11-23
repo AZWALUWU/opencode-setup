@@ -1,5 +1,6 @@
 {
   "$schema": "https://opencode.ai/config.json",
+  "instructions": ["/home/aza/vault/MEMORY.md"],
   "mcp": {
     "servers": {
       "playwright": {
@@ -35,7 +36,7 @@
         "url": "https://api.githubcopilot.com/mcp/",
         "oauth": false,
         "headers": {
-          "Authorization": "Bearer {env:GITHUB_MCP_TOKEN}"
+          "Authorization": "Bearer {file:/home/aza/.config/opencode/github-mcp-token}" // service does not inherit shell env
         }
       },
       "context7": {
@@ -45,6 +46,7 @@
     }
   },
   "plugins": [
-    "@dietrichgebert/ponytail"
+    "@dietrichgebert/ponytail",
+    "/home/aza/.config/opencode/plugins/obsidian-memory"
   ]
 }
